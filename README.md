@@ -193,10 +193,6 @@ jupyter notebook
 
 Open the notebook in the `notebooks` directory and execute the analysis cells in order.
 
-### **Step 6: Open the interactive dashboard**
-
-Open `dashboard/sp500_dashboard.html` in a modern web browser after the dashboard has been generated.
-
 ## **14\. Conclusion**
 
 This project demonstrates the use of Python-based data analytics to investigate historical stock market behaviour. Through data preparation, statistical analysis, comparative visualisations and interactive dashboard development, the project provides insights into stock price performance, daily returns, volatility and trading activity.
