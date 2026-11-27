@@ -1,0 +1,15 @@
+metric,value
+original_records,497472
+records_after_removing_invalid_keys_and_duplicates,497472
+invalid_dates_in_original_data,0
+missing_symbols_in_original_data,0
+duplicate_symbol_date_records_removed,0
+missing_ohlc_records,11
+invalid_ohlc_records,12
+extreme_daily_return_records_abs_gt_20_percent,87
+missing_volume_records,0
+zero_volume_records,4
+unique_symbols,505
+unique_trading_dates,1007
+first_trading_date,2014-01-02
+last_trading_date,2017-12-29

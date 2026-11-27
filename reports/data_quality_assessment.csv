@@ -1,0 +1,6 @@
+Quality_Check,Count
+Total Records,497472
+Extreme Daily Returns,87
+Invalid OHLC Records,12
+Missing OHLC Records,11
+Extreme Returns and Invalid OHLC Overlap,1

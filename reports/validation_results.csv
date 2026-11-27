@@ -1,0 +1,12 @@
+validation_test,errors_found,status
+Daily percentage returns,0,Passed
+20-day moving average,0,Passed
+50-day moving average,0,Passed
+20-day rolling volatility,0,Passed
+Duplicate symbol-date records,0,Passed
+Stocks with incorrect chronological ordering,0,Passed
+Stock filter: AAPL,0,Passed
+Stock filter: AMZN,0,Passed
+Stock filter: GOOGL,0,Passed
+Stock filter: MSFT,0,Passed
+Stock filter: NVDA,0,Passed
